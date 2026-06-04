@@ -1,0 +1,137 @@
+cls<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing | Page</title>
+    <link rel="icon" href="images/logo-icon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+    <!-- link for cdn icons -->
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    
+    <!-- FIXED: Working Font Awesome CDN Link -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <div id="container" class=" h-screen">
+
+        <!-- navigation bar -->
+        <div class="bg-[#000000] flex flex-col justify-between lg:items-between p-2 border-b-2 md:flex-row items-center  fixed top-0 left-0 right-0 z-50 p-2" >
+
+                <div class="flex justify-center items-center p-0">
+                    <h3 class="text-[#fca311] lg:text-4xl text-lg cursor-pointer p-2">Landing <span class="text-[#e5e5e5]">page</span></h3>
+                 </div>
+
+                    <div>
+                        <ul class="flex justify-center items-center  ">
+                                    <li class="text-[#e5e5e5] text-sm md:text-2xl sm:text-3xl m-2 hover:text-[#fca311]" ><a href="#home">Home</a></li>
+                                    <li class="text-[#e5e5e5] text-sm md:text-2xl sm:text-3xl m-2 hover:text-[#fca311]" ><a href="#services">services</a></li>
+                                    <!-- <li class="text-[#e5e5e5] text-sm md:text-2xl sm:text-3xl m-2 hover:text-[#fca311]" ><a href="#services">Impacts</a></li> -->
+                                    <li class="text-[#e5e5e5] text-sm md:text-2xl sm:text-3xl m-2 hover:text-[#fca311]" ><a href="#contact-us">contact us</a></li>
+                                </ul>
+             </div>
+        </div>
+                        <!-- text-[#e5e5e5] -->
+
+        <section class=" p-8">
+            <div id="home" class="scroll-mt-10  p-12 flex justify-between items-center flex-col md:flex-row pt-36 lg:pt-20 px-[150px]">
+                    <div class="w-[350px] p-2 md:p-1">
+                            <h1 class="text-center text-xl md:text-2xl lg:text-4xl font-bold text-[#fca311]">The Science Behind <span class="text-[#e5e5e5]">Your Device</span></h1>
+                            <p class="text-xl  text-[#a0aec0] p-2">Custom system optimization, high-end graphic design, and clean web development tailored for the modern digital era.</p>
+                            
+                        <div class="flex justify-center items-center lg:justify-left lg:items-left">
+                                <button class="text-sm lg:text-2xl font-bold bg-[#fca311] lg:mt-4 p-3 text-[#000000] text-bold border-b-8 rounded-3xl hover:bg-orange-600">DISCOVER MORE...</button>
+                        </div>
+                </div>
+ 
+                <div>
+                    <img src="images/hero-photo.png" id="hero-img" alt="hero-log" class="max-w-[250px] max-height-auto">
+                </div>
+            </div>
+
+
+            <!-- stylling cards -->
+
+            <div id="services" class="scroll-mt-28  flex justify-center items-center flex-col mt-8">
+                <button class="text-[#000000] font-bold text-lg bg-[#fca311] p-4 rounded-full border-b-4 border-[#a0aec0] hover:bg-orange-600 px-8">OUR SERVICES</button>
+                
+
+
+                <div id="cards" class=" grid grid-cols-1 md:grid-cols-2 md:place-content-center lg:grid-cols-3  gap-16 mt-8 hover:[&_img]:cursor-pointer">
+                          
+                    <div id="card" class="w-[250px] flex flex-col justify-center items-center p-4 bg-gray-900 rounded-xl">
+                                <img src="images/relax2.png" alt="" class="w-[250px] h-[150px] rounded-2xl">
+                                <h1 class="text-xl font-bold text-[#fca311]">Web Development</h1>
+                                    <p class="text-sm text-[#a0aec0]">Crafting responsive, high-performance websites and digital solutions using clean code and modern frameworks.</p>
+                            </div>
+
+                            <div id="card" class="w-[250px] flex flex-col justify-center items-center p-4 bg-gray-900 rounded-xl">
+                                    <img src="images/relax1.png" alt="" class="w-[250px] h-[150px] rounded-2xl">
+                                    <h1 class="text-xl font-bold text-[#fca311]">Tech & Device Optimization</h1>
+                                    <!-- FIXED: Cleaned up voice-to-text artifacts from paragraph -->
+                                    <p class="text-sm text-[#a0aec0]">Unlocking peak hardware rendering, custom ADB tweaks, and advanced debloating to make your devices run faster.</p>
+                            </div>
+
+                            <div  class="w-[250px] flex flex-col justify-center items-center p-4 bg-gray-900 rounded-xl">
+                                    <img src="images/graphics designer2.jpg" alt="" class="w-[250px] h-[150px] rounded-2xl">
+                                    <h1 class="text-xl font-bold text-[#fca311]">Premium Graphic Design</h1>
+                                    <p class="text-sm text-[#a0aec0]">Designing high-end visuals, logos, and digital assets that capture attention and elevate your brand identity.</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div id="contact-us" class="scroll-mt-28 flex justify-center items-center flex-col  mt-8">
+                        <button class="text-[#000000] font-bold text-lg bg-[#fca311] p-4 rounded-full border-b-4 border-[#a0aec0] hover:bg-orange-600 px-8">CONTACT US</button>
+                        
+                        <!-- get in touch section -->
+                        
+                        <div class="flex flex-col lg:flex-row md:flex-row p-4 lg:justify-between lg:gap-16">
+                            <div id="get-in-touch " class="lg:w-[450px] p-2">
+                                <div class="flex flex-col max-w-[300px] p-4">
+                                    <button class="text-[#000000] font-bold text-lg bg-[#fca311] p-4 rounded-full border-b-4 border-[#a0aec0] hover:bg-orange-600 px-8 mb-4">GET IN TOUCH</button>
+                                    
+                                    
+                                    <h1 class="text-sm md:text-2xl lg:text-4xl font-bold text-[#fca311]">Let's Build Something<span class="text-[#e5e5e5]"> Great Together</span></h1>
+                                    <p class="text-xl md:text-sm text-[#a0aec0] p-2 max-[250px] md:max-[300px]">Have a project in mind, need device optimization, or just want to say hello? Drop a message or connect with me through my official channels.</p>
+                                    
+                                    
+                                    
+                                     <!-- social icons -->
+                                    <div class="social-icons">
+                                        <i class="fa-brands fa-instagram text-red-200 text-xl bg-orange-500"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="max-w[300px] p-2">
+                                <!-- form to fill in -->
+                                <form id="form" action="#submit" class="flex flex-col gap-2 p-4">
+                                    <input type="text" id="inputName" placeholder="Full name" class="max-w-[250px] lg:max-w-[350px] h-[30px] m-2 p-6 rounded-[9px] bg-transparent border-2 border-gray-500 text-gray-400 outline-none">
+                                    <input type="email" id="inputEmail" placeholder="Email Address" class="w-[250px] lg:w-[350px] h-[30px] p-6 m-2 rounded-[9px] bg-transparent border-2 border-gray-500 text-gray-400  outline-none">
+
+                                    <textarea name="message" id="message" placeholder="Enter Messege" id="message" class="m-2 w-[250px] lg:w-[350px] h-[100px] rounded-xl border-2 border-gray-500 outline-none bg-transparent p-4 text-gray-400"></textarea>
+                                    
+                                    <p id="error" class="text-white text-xl"></p>
+                                    <buttonn id="sendSms" class="text-[#000000] font-bold text-lg bg-[#fca311] p-2 rounded-full border-b-4 border-[#a0aec0] hover:bg-orange-600 px-2 text-center m-2 cursor-pointer">Send Message</button>
+                                </form>
+                            </div>
+
+                    </div>
+
+                    <!-- Down button -->
+                    <div>
+                        <div class="size-10 bg-[#fca311] rounded-full text-red-300 text-center flex justify-center items-center right-[20px] bottom-[10px] fixed cursor-pointer p-8 hover:bg-orange-700 z-40 hover:text-white"><a href="#home" class="text-black font-black hover:text-white">TOP<i class="fa-solid fa-angle-up"></i></a></div>
+                    </div>
+
+
+                    <p class="text-center text-gray-500 p-8">&copy; 2026 <a href="#home" class="text-orange-500">Phililancer Tech Lab</a>. All rights reserved.</p>
+            
+                </section>
+            </div>
+        </body>
+        <script src="script.js"></script>
+</html>

@@ -1,0 +1,56 @@
+i, * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif !important;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    
+    background-color: var(--dorminant-color);
+}
+
+button {
+    position: relative;
+    background-color: #A78BFA;
+}
+
+:root {
+    --dorminant-color: #000000;
+    --secondary-color: #fca311;
+    --accente-color: #14213d;
+    --support-color: #e5e5e5;
+    --sub-heading: #a0aec0;
+}
+/* 
+#card {
+    box-shadow: 5px 5px 15px var(--secondary-color);
+    animation: 0.8s ease;
+    cursor: pointer;
+} */
+
+#card:hover {
+    transform: scale(1.02);
+}
+
+#hero-img {
+    animation: bounce 3s ease infinite
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(20px);
+
+    }
+    50% {
+        transform: translateY(0px);
+    }
+    
+    100% {
+        transform: translateY(20px);
+    }
+    
+}
